@@ -1,7 +1,13 @@
 # CornerWheel
 
 **Your windows, one corner away.**
-
+<p align="center">
+  <img
+    width="100%"
+    alt="CornerWheel — macOS window switcher"
+    src="https://github.com/user-attachments/assets/617c48b4-3a3e-4d90-85f5-bb77eef10862"
+  />
+</p>
 CornerWheel is a free, native macOS window switcher built with Swift, AppKit and SwiftUI. Hover at a configured bottom screen corner to open a translucent quarter-circle of upright window cards, browse with the mouse wheel or trackpad, and click a card to bring its window forward. Each eligible window is a separate entry, including multiple windows from one app. There are no accounts, subscriptions, advertisements or paywalls in the native app.
 
 > **Release scope:** this release uses application icons and window titles in upright cards, with one full card and up to two partly visible neighbors. The maintainer approved releasing this existing presentation. Actual window-content previews are a separately scoped future feature; this checkout does not provide them. See [release readiness and roadmap](ROADMAP.md).
